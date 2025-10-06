@@ -1,0 +1,11 @@
+# Private Keys File
+# One private key per line (base58 encoded)
+# Lines starting with # are ignored
+# Empty lines are ignored
+
+# Example (replace with your actual private keys):
+# 5Kb8kLf9CJmPPWZsFRK1AEFjWZJ8nG9tDFi8XgK1T2GxHzEd2KLz9F4ZnW8DhXkF3qJ7jC5TvX1K
+# 3Hd7jF9KlM2NpQ8R1SwT5VxY6ZaB3CdE4FgH5IjK6LmN7OpQ8RsT9UvW1XyZ2AbC3DeF4GhI5JkL
+
+# Add your private keys here:
+2TcVsubLyT8hbqaJ59inSnxsD8UzH1TKaTZbAJEP3Tit4jbavw1LHa1zk5qcNpznVeN1XJf4Hp1knHvsmEsW8th
